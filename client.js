@@ -226,7 +226,7 @@ window.__ModuleLoader__.load({
           ['deleted_reply', 'deleted_thread', 'hidden_thread'].includes(kind) ? field('page', '官方恢复列表页码', '默认第 1 页') : null,
           kind === 'section' ? [field('to_tab_id', '目标分区 ID'), field('from_tab_id', '原分区 ID（如有）')] : null,
           h('div', { className: 'actions' }, button('核对目标', checkTarget, busy || !selected || !bar)),
-          target?.bar === bar ? h('div', { className: 'result' }, h('strong', null, target.label + ' · ' + target.bar + '吧'),
+          target && target.bar === bar ? h('div', { className: 'result' }, h('strong', null, target.label + ' · ' + target.bar + '吧'),
             h('p', null, target.target_label + ' · ' + [target.thread_id, target.post_id, target.sub_reply_id, target.user_uid].filter(Boolean).join(' / ')),
             target.days ? hint(target.days + ' 天 · ' + target.reason) : null,
             h('div', { className: 'actions' }, button('确认' + target.label, () => review(preview, true), busy, true),

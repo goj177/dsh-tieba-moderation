@@ -4,7 +4,7 @@
 
 ## 使用方法
 
-1. 在 DeepSeek Harness 的同一个 profile 安装欧鲸鲸主插件 3.5.60 或更高版本，以及本仓库 Releases 提供的 `dsh-tieba-moderation-1.1.0.tgz`。
+1. 在 DeepSeek Harness 的同一个 profile 安装欧鲸鲸主插件 3.5.60 或更高版本，以及本仓库 [Releases](https://github.com/goj177/dsh-tieba-moderation/releases/latest) 提供的最新吧务插件安装包。
 2. 在欧鲸鲸绑定一个有吧务权限的贴吧账号。打开「DSH 设置 → 欧鲸鲸-吧务管理」，插件会核验该账号担任吧务的贴吧。
 3. 选择贴吧后可编辑或读取吧规。处罚模式适用于已配置吧规的贴吧，默认「需要确认」。需要处理时，先核对贴吧、楼层、对象和原因，再确认。
 
