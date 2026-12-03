@@ -1,0 +1,3 @@
+- insert:
+    - id: tieba-moderation
+      name: ./index.js
